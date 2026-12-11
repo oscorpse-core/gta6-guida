@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/gta6-guida/sw.js', { scope: '/gta6-guida/' })})}
