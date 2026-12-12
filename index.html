@@ -10,9 +10,17 @@
     <meta name="apple-mobile-web-app-title" content="GTA6 Guida" />
     <link rel="icon" href="/gta6-guida/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/gta6-guida/apple-touch-icon.png" />
+    <script>
+      // Apply the stored theme before first paint to avoid a dark flash.
+      (function () {
+        var t = localStorage.getItem("gta6-companion:theme");
+        var light = t === "light" || (t !== "dark" && matchMedia("(prefers-color-scheme: light)").matches);
+        document.documentElement.dataset.theme = light ? "light" : "dark";
+      })();
+    </script>
     <title>GTA 6 Companion</title>
-    <script type="module" crossorigin src="/gta6-guida/assets/index-d8qZJ-Hp.js"></script>
-    <link rel="stylesheet" crossorigin href="/gta6-guida/assets/index-Bm5rrqyH.css">
+    <script type="module" crossorigin src="/gta6-guida/assets/index-C25doQ2h.js"></script>
+    <link rel="stylesheet" crossorigin href="/gta6-guida/assets/index-sMQ49zHG.css">
   <link rel="manifest" href="/gta6-guida/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/gta6-guida/registerSW.js"></script></head>
   <body>
     <div id="root"></div>
